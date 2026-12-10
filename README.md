@@ -48,11 +48,11 @@ entram na análise de idade.
 
 Dois cuidados que aparecem nas consultas:
 
-- **Clima duplicado (05):** a tabela `clima` tem três horários repetidos, na
+- Clima duplicado (05): a tabela `clima` tem três horários repetidos, na
   troca do horário de verão. Juntar direto contaria esses voos duas vezes, então
   a CTE deixa primeiro uma linha por aeroporto e hora. Um teste confere que
   nenhum voo é contado em dobro.
-- **Companhias pequenas (02):** com poucos voos a média oscila muito, então a
+- Companhias pequenas (02): com poucos voos a média oscila muito, então a
   consulta 02 só ranqueia companhias com mil voos ou mais. A 06 não tem esse
   filtro, e por isso a Frontier (685 voos) aparece nela.
 
